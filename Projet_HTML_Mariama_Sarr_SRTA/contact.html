@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <style>
+
+        /* Styles de base pour l'en-tête */
+
+        header {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            background-color: #000000;
+
+            padding: 10px;
+
+        }
+
+        
+
+        /* Logo à gauche */
+
+        .logo img {
+
+            height: auto;
+            width: 150px;
+
+        }
+
+
+
+        /* Menu de navigation */
+
+        nav ul {
+
+            list-style-type: none;
+
+            margin: 0;
+
+            padding: 0;
+
+            display: flex;
+
+        }
+
+
+
+        nav ul li {
+
+            margin: 0 15px;
+
+        }
+
+
+
+        nav ul li a {
+
+            color: rgb(221, 77, 154);
+
+            text-decoration: none;
+
+            font-size: 16px;
+
+            padding: 8px 12px;
+
+            display: block;
+
+        }
+
+
+
+        nav ul li a:hover {
+
+            background-color: #000000;
+
+            border-radius: 4px;
+
+        }
+
+
+
+        /* Corps de la page */
+
+        main {
+
+            padding: 20px;
+
+            font-family: Arial, sans-serif;
+
+        }
+
+
+
+
+
+        h1 {
+
+            font-size: 2em;
+
+            margin-bottom: 10px;
+
+        }
+
+
+
+        p {
+
+            line-height: 1.6;
+
+        }
+
+
+
+    </style>
+
+</head>
+
+<body>
+
+
+
+    <header>
+
+        <!-- Logo à gauche -->
+
+        <div class="logo">
+
+            <img src="logo.jpg" alt="Logo de l'entreprise">
+
+        </div>
+
+
+
+        <!-- Menu de navigation -->
+
+        <nav>
+
+            <ul>
+
+                <li><a href="accueil.html">Accueil</a></li>
+
+                <li><a href="produits.html">Produits</a></li>
+
+                <li><a href="contact.html">Contactez-nous</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        form {
+            max-width: 400px;
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 1px solid #000000;
+            border-radius: 4px;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #000000;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #c44386;
+        }
+        #result {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <h1>Page de Contact</h1>
+    <form id="contactForm">
+        <label for="name">Nom :</label>
+        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" placeholder="Votre email" required>
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" rows="4" placeholder="Votre message" required></textarea>
+
+        <button type="button" onclick="afficherDonnees()">Envoyer</button>
+    </form>
+
+    <div id="result" style="display:none;">
+        <h2>Données saisies :</h2>
+        <p><strong>Nom :</strong> <span id="resName"></span></p>
+        <p><strong>Email :</strong> <span id="resEmail"></span></p>
+        <p><strong>Message :</strong> <span id="resMessage"></span></p>
+    </div>
+
+    <script>
+        function afficherDonnees() {
+            // Récupérer les données du formulaire
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            // Afficher les données dans la section de résultats
+            document.getElementById('resName').textContent = name;
+            document.getElementById('resEmail').textContent = email;
+            document.getElementById('resMessage').textContent = message;
+
+            // Montrer le div de résultat
+            document.getElementById('result').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

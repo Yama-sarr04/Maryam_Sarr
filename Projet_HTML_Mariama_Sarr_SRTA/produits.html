@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <style>
+        /* Styles de base pour l'en-tête */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000000;
+            padding: 10px;
+        }
+
+        .logo img {
+            height: auto;
+            width: 150px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: rgb(221, 77, 154);
+            text-decoration: none;
+            font-size: 16px;
+            padding: 8px 12px;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            background-color: #000000;
+            border-radius: 4px;
+        }
+
+        /* Corps de la page */
+        main {
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        /* Grille pour afficher les images */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 colonnes */
+            gap: 20px; /* Espace entre les colonnes et les lignes */
+            margin-top: 20px;
+        }
+
+        .product-item {
+            text-align: center;
+        }
+
+        img {
+            width: 100%; /* Remplir l'espace de la colonne */
+            height: 200px; /* Hauteur fixe */
+            object-fit: cover; /* Recadrage pour conserver une bonne apparence */
+            border: 1px solid #000000;
+            border-radius: 8px; /* Coins arrondis (facultatif) */
+        }
+
+        .product-item p {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <div class="logo">
+        <img src="logo.jpg" alt="Logo de l'entreprise">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="accueil.html">Accueil</a></li>
+            <li><a href="produits.html">Produits</a></li>
+            <li><a href="contact.html">Contactez-nous</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h2>Nous vous présentons nos produits</h2>
+
+    <div class="product-grid">
+        <div class="product-item">
+            <img src="produit1.jpg" alt="Swiss Rol">
+            <p>Swiss Rol</p>
+        </div>
+        <div class="product-item">
+            <img src="produit2.jpg" alt="Croissants">
+            <p>Croissants</p>
+        </div>
+        <div class="product-item">
+            <img src="produit3.jpg" alt="Roulés à la crème pâtissière et chocolat">
+            <p>Roulés à la crème pâtissière et chocolat</p>
+        </div>
+        <div class="product-item">
+            <img src="produit4.jpg" alt="Beignets au Nutella">
+            <p>Beignets au Nutella</p>
+        </div>
+        <div class="product-item">
+            <img src="produit5.jpg" alt="Kinder Bueno Cupcakes">
+            <p>Kinder Bueno Cupcakes</p>
+        </div>
+        <div class="product-item">
+            <img src="produit6.jpg" alt="Macaron">
+            <p>Macaron</p>
+        </div>
+        <div class="product-item">
+            <img src="produit7.jpg" alt="Gâteau">
+            <p>Gâteau</p>
+        </div>
+        <div class="product-item">
+            <img src="produit8.jpg" alt="Crêpe">
+            <p>Crêpe</p>
+        </div>
+        <div class="product-item">
+            <img src="produit9.jpg" alt="Chocolat chaud blanc">
+            <p>Chocolat chaud blanc</p>
+        </div>
+        <div class="product-item">
+            <img src="produit10.jpg" alt="Milkshake vanille">
+            <p>Milkshake vanille</p>
+        </div>
+        <div class="product-item">
+            <img src="produit11.jpg" alt="Milkshake Oréo">
+            <p>Milkshake Oréo</p>
+        </div>
+        <div class="product-item">
+            <img src="produit12.jpg" alt="Chocolat chaud gourmand">
+            <p>Chocolat chaud gourmand</p>
+        </div>
+    </div>
+</main>
+</body>
+</html>
